@@ -1,0 +1,23 @@
+name: pqc_demo
+description: Demo educativa de criptografía poscuántica (ML-KEM + ML-DSA) en Flutter.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'   # Dart 3 o superior (usamos records: final (a, b) = ...)
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # ML-KEM (FIPS 203) y ML-DSA (FIPS 204) en Dart puro
+  pqcrypto: ^0.4.5
+  # AES-256-GCM y HKDF (criptografía simétrica clásica, ya resistente a cuántica)
+  cryptography: ^2.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
